@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sony Store – Máy ảnh Alpha, tai nghe, PlayStation, TV Bravia chính hãng">
+<title>Sony Store – Chính hãng Sony Việt Nam</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#0d0d0d;--mu:#6b6b70;--sf:#f5f5f7;--bd:#e6e6ea;--im:#e9edf5;--ink:#0d0d0d;--oi:#fff;--bl:#0070d1;--pill:#d6e4ff;--sh:0 6px 16px rgba(0,0,0,.1)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121214;--fg:#f2f2f5;--mu:#9a9aa2;--sf:#1e1e22;--bd:#2c2c31;--im:#23262e;--ink:#f2f2f5;--oi:#0d0d0d;--pill:#1c3358;--sh:0 6px 16px rgba(0,0,0,.5)}}
+:root[data-theme=dark]{--bg:#121214;--fg:#f2f2f5;--mu:#9a9aa2;--sf:#1e1e22;--bd:#2c2c31;--im:#23262e;--ink:#f2f2f5;--oi:#0d0d0d;--pill:#1c3358;--sh:0 6px 16px rgba(0,0,0,.5)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Roboto,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}a{color:inherit;text-decoration:none}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.hr{display:flex;align-items:center;gap:20px;height:68px}
+.logo{font-weight:900;font-size:24px;letter-spacing:8px}
+nav{display:flex;gap:6px}nav a{padding:8px 14px;border-radius:20px;font-size:14px;font-weight:500;color:var(--mu)}nav a:hover{background:var(--sf);color:var(--fg)}
+.sb{flex:1;max-width:380px;margin-left:auto;display:flex;align-items:center;gap:10px;height:44px;padding:0 16px;border-radius:22px;background:var(--sf);color:var(--mu)}
+.sb input{flex:1;min-width:0;border:0;background:none;outline:0;font:400 14px Roboto;color:var(--fg)}
+.ib{position:relative;width:44px;height:44px;border-radius:22px;background:var(--sf);display:grid;place-items:center;flex:none}.ib:hover{background:var(--pill)}
+em{font-style:normal;position:absolute;top:-2px;right:-2px;min-width:18px;height:18px;border-radius:9px;background:var(--bl);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 4px}em:empty{display:none}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;padding:28px 0}
+.bc{position:relative;border-radius:28px;padding:36px;color:#fff;overflow:hidden;min-height:280px;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px}
+.bc span{font-size:12px;letter-spacing:2px;opacity:.7}.bc h2{margin:0;font-size:46px;line-height:1.05}.bc p{margin:0 0 14px;max-width:260px;opacity:.85;line-height:1.4}
+.bc .bi{position:absolute;right:-10px;bottom:-10px;opacity:.15}
+.bc .b1{background:#fff;color:#0d0d0d}
+.btn{height:48px;padding:0 28px;border-radius:24px;background:var(--ink);color:var(--oi);font-size:15px;font-weight:500;transition:.2s}.btn:hover{opacity:.85}
+.btn.bl{background:var(--bl);color:#fff}.btn.ol{background:none;border:1px solid #79747e;color:var(--fg)}.btn.wh{background:#fff;color:#0d0d0d}.btn[disabled]{opacity:.4}
+section{padding:28px 0}.sh{display:flex;justify-content:space-between;align-items:end;margin-bottom:18px;gap:12px;flex-wrap:wrap}
+.sh h2{margin:0;font-size:28px}.sh p{margin:4px 0 0;color:var(--mu);font-size:14px}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cc{height:200px;border-radius:24px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;box-shadow:var(--sh);background:var(--sf);transition:.2s}.cc:hover{transform:translateY(-4px)}
+.cc.k{background:var(--ink);color:var(--oi)}.cc.b{background:var(--bl);color:#fff}.cc b{font-size:17px;display:block}.cc small{opacity:.65;font-size:12px}
+.tb{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;flex:1;scrollbar-width:none}.chips button{height:38px;padding:0 18px;border-radius:19px;border:1px solid var(--bd);font-size:14px;font-weight:500;flex:none}
+.chips .on{background:var(--ink);color:var(--oi);border-color:var(--ink)}
+select{height:38px;border-radius:19px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);padding:0 14px;font:500 14px Roboto}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.pc{background:var(--bg);border:1px solid var(--bd);border-radius:22px;box-shadow:var(--sh);padding:10px 10px 16px;display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:.2s}.pc:hover{transform:translateY(-4px)}
+.pim{background:var(--im);border-radius:16px;height:150px;display:grid;place-items:center;transition:.3s}
+.pt{background:var(--ink);color:var(--oi);border-radius:18px;width:84px;height:84px;display:grid;place-items:center;transition:.3s}
+.pi{display:flex;flex-direction:column;gap:5px;padding:0 6px}.pi small{font-size:12px;font-weight:500;color:var(--bl)}.pi b.n{font-size:15px;font-weight:500;min-height:38px;line-height:19px}
+.rt{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--mu)}.rt svg{color:var(--bl)}
+.pr{display:flex;justify-content:space-between;align-items:center}.pr b{font-size:16px}
+.ad{width:36px;height:36px;border-radius:18px;background:var(--ink);color:var(--oi);display:grid;place-items:center}
+.em{text-align:center;color:var(--mu);padding:48px 0;grid-column:1/-1}
+.promo{display:flex;align-items:center;gap:20px;border-radius:28px;background:var(--sf);padding:28px 32px}
+.promo i{width:64px;height:64px;border-radius:20px;background:var(--bl);color:#fff;display:grid;place-items:center;flex:none}
+.promo h3{margin:0 0 4px;font-size:22px}.promo p{margin:0;color:var(--mu)}.promo .btn{margin-left:auto}
+.tk{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}
+.tf{display:flex;gap:10px;margin-top:14px}.in{width:100%;height:48px;border:0;border-radius:12px;background:var(--sf);color:var(--fg);padding:0 16px;font:400 15px Roboto;outline:0}.in:focus{box-shadow:0 0 0 2px var(--bl)}
+.tl{background:var(--sf);border-radius:24px;padding:24px;min-height:200px}
+.ts{display:flex;gap:14px}.rl{display:flex;flex-direction:column;align-items:center}.dtc{width:38px;height:38px;border-radius:19px;background:var(--bl);color:#fff;display:grid;place-items:center}
+.dtc.cur{box-shadow:0 0 0 4px var(--pill)}.dtc.off{background:var(--bg);color:var(--mu)}.ln{width:2px;height:26px;background:var(--bl)}.ln.off{background:var(--bd)}
+.tx{padding-top:7px;font-size:15px;font-weight:500}.tx small{display:block;color:var(--mu);font-weight:400;font-size:13px;margin-top:2px}.ts.off .tx{color:var(--mu)}
+footer{margin-top:40px;background:var(--ink);color:var(--oi);padding:40px 0 28px}footer .fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
+footer h4{margin:0 0 12px;font-size:14px}footer a,footer p{display:block;font-size:13px;opacity:.7;margin:0 0 8px;line-height:1.5}footer .logo{display:block;margin-bottom:12px;opacity:1}
+.cp{border-top:1px solid rgba(128,128,128,.3);margin-top:24px;padding-top:16px;font-size:12px;opacity:.6}
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:40;align-items:center;justify-content:center;padding:16px}
+#ov.on{display:flex}#md{background:var(--bg);border-radius:28px;width:100%;max-width:880px;max-height:92vh;overflow:auto;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+#md.sm{max-width:420px}.x{position:absolute;right:16px;top:16px;z-index:2}
+.dt{display:grid;grid-template-columns:1fr 1fr}.dg{background:var(--im);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:32px;min-height:340px}
+.dg .pt{width:150px;height:150px;border-radius:28px}.ang{display:flex;gap:12px;align-items:center}.ang .ib{width:34px;height:34px}
+.dp{width:8px;height:8px;border-radius:4px;background:#c9c9cf;transition:.3s}.dp.on{width:24px;background:var(--bl)}
+.di{padding:36px 28px;display:flex;flex-direction:column;gap:10px}.di small{color:var(--bl);font-weight:500}.di h1{margin:0;font-size:30px}.di .pp{font-size:30px;font-weight:700}
+.sp3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0}.sp3 div{background:var(--sf);border-radius:14px;padding:12px 6px;text-align:center;color:var(--bl);display:flex;flex-direction:column;align-items:center;gap:4px}
+.sp3 span{color:var(--mu);font-size:11px}.sp3 b{color:var(--fg);font-size:12px;font-weight:500}
+.mp{padding:28px}.mp h2{margin:0 0 16px;font-size:24px}.mp h4{margin:18px 0 10px;font-size:15px}
+.ci{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--bd);border-radius:18px;margin-bottom:10px}
+.ci .pim{width:68px;height:68px;flex:none;border-radius:14px}.ci .pt{width:44px;height:44px;border-radius:12px}.ci .in2{flex:1;font-size:14px;display:flex;flex-direction:column;gap:3px}
+.stp{display:flex;align-items:center;gap:10px}.stp button{width:30px;height:30px;border-radius:15px;background:var(--sf);display:grid;place-items:center}.stp .p{background:var(--ink);color:var(--oi)}
+.tot{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mu);padding:14px 0}.tot b{font-size:24px;color:var(--fg)}
+.fd{margin-bottom:12px}.fd label{display:block;font-size:12px;font-weight:500;color:var(--mu);margin-bottom:6px}
+.po{display:flex;align-items:center;gap:12px;padding:0 16px;height:62px;border:1.5px solid var(--bd);border-radius:18px;width:100%;text-align:left;margin-bottom:10px}.po.on{border-color:var(--bl)}
+.po i{width:38px;height:38px;border-radius:12px;background:var(--sf);display:grid;place-items:center}.po.on i{background:var(--bl);color:#fff}.po div{flex:1}.po b{display:block;font-size:14px;font-weight:500}.po small{font-size:12px;color:var(--mu)}
+.er{color:#d92d20;font-size:13px;min-height:18px;margin:6px 0}.ok{text-align:center;padding:40px 28px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.ok .bg{width:92px;height:92px;border-radius:46px;background:var(--bl);color:#fff;display:grid;place-items:center;box-shadow:0 12px 24px rgba(0,112,209,.4)}.ok h2{margin:0;font-size:26px}.ok p{margin:0;color:var(--mu);font-size:14px;line-height:1.5}
+.code{width:100%;background:var(--sf);border-radius:18px;padding:14px}.code small{color:var(--mu);font-size:12px}.code b{display:block;font-size:26px;font-weight:900;letter-spacing:2px}
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:41;transform:translateX(100%);transition:.3s;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.2)}#dr.on{transform:none}
+#dr .hd{display:flex;justify-content:space-between;align-items:center;padding:20px}#dr .hd h2{margin:0;font-size:22px}#db{flex:1;overflow:auto;padding:0 20px}#df{padding:16px 20px;border-top:1px solid var(--bd)}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--oi);padding:12px 20px;border-radius:24px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:90%;text-align:center}#toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:860px){.hero,.tk,.dt,footer .fg{grid-template-columns:1fr}.cg{grid-template-columns:1fr 1fr}.hr{flex-wrap:wrap;height:auto;padding:10px 0}nav{order:5;width:100%;overflow-x:auto}.sb{order:4;max-width:none;flex:1 1 100%}.promo{flex-direction:column;text-align:center}.promo .btn{margin:0}.bc h2{font-size:36px}}
+</style></head><body>
+<header><div class="w hr"><a class="logo" href="#top">SONY</a><nav><a href="#top">Trang chủ</a><a href="#cat">Danh mục</a><a href="#sp">Sản phẩm</a><a href="#tg">Trả góp</a><a href="#tk">Tra cứu đơn</a></nav>
+<label class="sb" id="top"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg><input id="q" type="search" placeholder="Tìm Alpha, WH-1000XM5, PS5…" autocomplete="off"></label>
+<button class="ib" data-a="login" id="ub" aria-label="Tài khoản"></button><button class="ib" data-a="cart" aria-label="Giỏ hàng" id="cb"></button></div></header>
+<main class="w">
+<div class="hero" id="hero"></div>
+<section id="cat"><div class="sh"><div><h2>Khám phá</h2><p>Chọn thế giới của bạn</p></div></div><div class="cg" id="cg"></div></section>
+<section id="sp"><div class="sh"><div><h2>Sản phẩm</h2><p id="cnt"></p></div></div><div class="tb"><div class="chips" id="chips"></div><select id="so" aria-label="Sắp xếp"><option value="">Nổi bật</option><option value="a">Giá tăng dần</option><option value="d">Giá giảm dần</option><option value="r">Đánh giá cao</option></select></div><div class="g" id="pg"></div></section>
+<section id="tg"><div class="promo"><i id="pi"></i><div><h3>Trả góp 0%</h3><p>Kỳ hạn đến 12 tháng, duyệt nhanh, chỉ cần thẻ tín dụng.</p></div><button class="btn bl" data-a="inst">Tìm hiểu thêm</button></div></section>
+<section id="tk"><div class="tk"><div><div class="sh" style="margin:0"><div><h2>Theo dõi đơn hàng</h2><p>Cập nhật theo thời gian thực</p></div></div><div class="tf"><input class="in" id="tc" placeholder="Nhập mã đơn, ví dụ SN-482913" value="SN-482913"><button class="btn" data-a="track">Tra cứu</button></div><p class="er" id="te"></p></div><div class="tl" id="tl"></div></div></section>
+</main>
+<footer><div class="w"><div class="fg"><div><a class="logo" href="#top" style="opacity:1">SONY</a><p>Cửa hàng trực tuyến chính hãng Sony Việt Nam. Bảo hành toàn quốc, đổi trả trong 30 ngày.</p></div><div><h4>Sản phẩm</h4><a href="#sp">Máy ảnh &amp; Ống kính</a><a href="#sp">Âm thanh</a><a href="#sp">Gaming</a><a href="#sp">TV Bravia</a></div><div><h4>Hỗ trợ</h4><a href="#tk">Tra cứu đơn hàng</a><a href="#tg">Trả góp 0%</a><a>Chính sách bảo hành</a></div><div><h4>Liên hệ</h4><p>Hotline: 1800 588 885</p><p>support@sony-store.vn</p></div></div><div class="cp">© 2026 Sony Store. Trang demo thiết kế từ Figma.</div></div></footer>
+<div id="ov"><div id="md" role="dialog" aria-modal="true"></div></div>
+<aside id="dr" aria-label="Giỏ hàng"><div class="hd"><h2 id="dh"></h2><button class="ib" data-a="close" aria-label="Đóng">×</button></div><div id="db"></div><div id="df"></div></aside>
+<div id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s);
+const I={camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',video:'<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/>',crosshair:'<circle cx="12" cy="12" r="8"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>',headphones:'<path d="M4 15v-3a8 8 0 0116 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/>',gamepad:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M16 11.5h.01M18 13.5h.01"/>',tv:'<rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 3l4 4 4-4"/>',cart:'<path d="M3 4h2l2.5 11h10l2-8H6.5"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',star:'<path fill="currentColor" stroke="none" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',chevL:'<path d="M15 5l-7 7 7 7"/>',chevR:'<path d="M9 5l7 7-7 7"/>',check:'<path d="M5 12.5l4.5 4.5L19 7"/>',percent:'<path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',wallet:'<path d="M3 7h16a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M3 7l12-3v3"/><circle cx="17" cy="13.5" r="1"/>',package:'<path d="M12 3l8 4v10l-8 4-8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/>',truck:'<path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>',home:'<path d="M4 11l8-7 8 7v9H4z"/>',grid:'<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>'};
+const ic=(n,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+const M=n=>n.toLocaleString('vi-VN')+'₫';
+const P=[
+{id:1,c:'cam',t:'Alpha',n:'Sony Alpha 7 IV',p:59990000,r:4.9,i:'camera',v:['Full-frame 33MP','759 điểm AF pha','4K 60p 10-bit']},
+{id:2,c:'cam',t:'Alpha',n:'Sony Alpha 7C II',p:49990000,r:4.8,i:'camera',v:['Full-frame 33MP','759 điểm AF pha','4K 60p 10-bit']},
+{id:3,c:'cam',t:'ZV',n:'Sony ZV-E10 II',p:24990000,r:4.7,i:'video',v:['APS-C 26MP','Real-time Tracking','4K 120p']},
+{id:4,c:'cam',t:'Ống kính',n:'FE 24-70mm F2.8 GM II',p:49990000,r:4.9,i:'crosshair',v:['Full-frame','XD Linear AF','Quay 4K mượt']},
+{id:5,c:'au',t:'Âm thanh',n:'WH-1000XM5',p:8490000,r:4.8,i:'headphones',v:['Chống ồn 8 mic','Pin 30 giờ','Bluetooth 5.2']},
+{id:6,c:'ga',t:'Gaming',n:'PlayStation 5 Slim',p:13490000,r:4.9,i:'gamepad',v:['SSD 1TB','Ray tracing','4K 120Hz']},
+{id:7,c:'tv',t:'TV Bravia',n:'Bravia 8 OLED 55 inch',p:42990000,r:4.8,i:'tv',v:['OLED XR','4K 120Hz','Acoustic Surface+']}];
+const SP={cam:[['camera','Cảm biến'],['crosshair','Lấy nét'],['video','Quay phim']],au:[['headphones','Chống ồn'],['package','Pin'],['wallet','Kết nối']],ga:[['gamepad','Ổ cứng'],['crosshair','Hiệu năng'],['tv','Xuất hình']],tv:[['tv','Màn hình'],['grid','Độ phân giải'],['headphones','Âm thanh']]};
+const C={cam:['Máy ảnh &amp; Ống kính','Alpha · ZV · G Master','camera','k'],au:['Âm thanh','Tai nghe · Loa','headphones',''],ga:['Gaming','PS5 · Phụ kiện','gamepad','b'],tv:['TV Bravia','OLED · Mini LED','tv','']};
+const PAY=[['card','Thẻ quốc tế','Visa · Mastercard · JCB'],['wallet','Ví điện tử','MoMo · ZaloPay · VNPay'],['percent','Trả góp 0%','Kỳ hạn 6–12 tháng']];
+const ST=[['package','Đã đặt hàng','Sony đã nhận đơn của bạn'],['check','Đang chuẩn bị hàng','Kiểm tra &amp; đóng gói chính hãng'],['truck','Đang vận chuyển','Dự kiến giao trong 2 ngày'],['home','Giao thành công','Chúc bạn trải nghiệm tuyệt vời']];
+let S={user:null,cart:{},orders:[{c:'SN-482913',s:2,t:0,d:'20/11/2026'},{c:'SN-318204',s:3,t:0,d:'12/10/2026'}],f:{n:'',p:'',a:'',y:0}};
+try{Object.assign(S,JSON.parse(localStorage.getItem('sonyweb')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('sonyweb',JSON.stringify(S))}catch(e){}};
+const count=()=>Object.values(S.cart).reduce((a,b)=>a+b,0),total=()=>Object.entries(S.cart).reduce((s,[i,q])=>s+P[i-1].p*q,0);
+let F='all',SO='',Q='',G=1,tm,last=null;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>t.classList.remove('on'),2400)};
+const head=()=>{$('#cb').innerHTML=ic('cart')+`<em>${count()||''}</em>`;$('#ub').innerHTML=S.user?`<b style="font-size:15px">${S.user[0].toUpperCase()}</b>`:ic('user')};
+const card=p=>`<article class="pc" data-a="open" data-i="${p.id}"><div class="pim"><div class="pt">${ic(p.i,40)}</div></div><div class="pi"><small>${p.t}</small><b class="n">${p.n}</b><span class="rt">${ic('star',13)}${p.r} · Chính hãng</span><div class="pr"><b>${M(p.p)}</b><button class="ad" data-a="add" data-i="${p.id}" aria-label="Thêm ${p.n} vào giỏ">${ic('plus',16)}</button></div></div></article>`;
+function grid(){let it=P.filter(p=>(F=='all'||p.c==F)&&(p.n+' '+p.t).toLowerCase().includes(Q));if(SO=='a')it.sort((a,b)=>a.p-b.p);if(SO=='d')it.sort((a,b)=>b.p-a.p);if(SO=='r')it.sort((a,b)=>b.r-a.r);
+$('#pg').innerHTML=it.length?it.map(card).join(''):'<p class="em">Không tìm thấy sản phẩm phù hợp.</p>';$('#cnt').textContent=it.length+' sản phẩm';
+$('#chips').innerHTML=[['all','Tất cả'],...Object.entries(C).map(([k,c])=>[k,c[0]])].map(([k,l])=>`<button class="${F==k?'on':''}" data-a="chip" data-k="${k}">${l}</button>`).join('')}
+function init(){$('#hero').innerHTML=`<div class="bc" style="background:#0d0d0d"><span>DÒNG SẢN PHẨM</span><h2>Alpha</h2><p>Chạm tới khoảnh khắc hoàn hảo</p><button class="btn wh" data-a="chip" data-k="cam" data-go="1">Khám phá</button><div class="bi">${ic('camera',260)}</div></div><div class="bc" style="background:#0070d1"><span>DÒNG SẢN PHẨM</span><h2>PlayStation</h2><p>Chơi không giới hạn</p><button class="btn wh" data-a="chip" data-k="ga" data-go="1">Khám phá</button><div class="bi">${ic('gamepad',240)}</div></div>`;
+$('#cg').innerHTML=Object.entries(C).map(([k,c])=>`<button class="cc ${c[3]}" data-a="chip" data-k="${k}" data-go="1">${ic(c[2],42)}<span><b>${c[0]}</b><small>${c[1]}</small></span></button>`).join('');$('#pi').innerHTML=ic('percent',30);grid();head();track()}
+const modal=(h,sm)=>{$('#md').className=sm?'sm':'';$('#md').innerHTML=`<button class="ib x" data-a="close" aria-label="Đóng">×</button>`+h;$('#ov').classList.add('on')};
+const closeAll=()=>{$('#ov').classList.remove('on');$('#dr').classList.remove('on')};
+function detail(id){const p=P[id-1],tf=['rotate(-10deg) scale(.92)','none','rotate(10deg) scale(.92)'][G];
+modal(`<div class="dt"><div class="dg"><div class="pt" style="transform:${tf}">${ic(p.i,90)}</div><div class="ang"><button class="ib" data-a="ang" data-i="${id}" data-n="-1" aria-label="Góc trước">${ic('chevL',16)}</button>${[0,1,2].map(k=>`<span class="dp ${G==k?'on':''}"></span>`).join('')}<button class="ib" data-a="ang" data-i="${id}" data-n="1" aria-label="Góc sau">${ic('chevR',16)}</button></div></div><div class="di"><small>${p.t}</small><h1>${p.n}</h1><div class="rt" style="font-size:14px">${ic('star',15)}<b>${p.r}</b> · Chính hãng Sony Việt Nam</div><div class="pp">${M(p.p)}</div><div class="sp3">${SP[p.c].map((s,k)=>`<div>${ic(s[0],24)}<span>${s[1]}</span><b>${p.v[k]}</b></div>`).join('')}</div><div style="display:flex;gap:10px;margin-top:8px"><button class="btn ol" style="flex:1" data-a="add" data-i="${id}">Thêm vào giỏ</button><button class="btn bl" style="flex:1" data-a="buy" data-i="${id}">Mua ngay</button></div></div></div>`)}
+function cart(open){const e=Object.entries(S.cart);$('#dh').textContent=`Giỏ hàng (${count()})`;
+$('#db').innerHTML=e.length?e.map(([i,q])=>{const p=P[i-1];return `<div class="ci"><div class="pim"><div class="pt">${ic(p.i,24)}</div></div><div class="in2"><b style="font-weight:500">${p.n}</b><b>${M(p.p)}</b><div class="stp"><button data-a="qty" data-i="${i}" data-n="-1" aria-label="Giảm">${ic('minus',14)}</button><span>${q}</span><button class="p" data-a="qty" data-i="${i}" data-n="1" aria-label="Tăng">${ic('plus',14)}</button></div></div></div>`}).join(''):'<p class="em" style="display:block">Giỏ hàng đang trống.</p>';
+$('#df').innerHTML=`<div class="tot" style="padding-top:0">Tổng cộng<b>${M(total())}</b></div><button class="btn bl" style="width:100%;height:54px" data-a="pay" ${e.length?'':'disabled'}>Tiến hành thanh toán</button>`;if(open)$('#dr').classList.add('on');head()}
+function pay(){if(!S.user)return login('pay');const f=S.f;if(!f.n)f.n=S.user;$('#dr').classList.remove('on');
+modal(`<div class="mp"><h2>Thanh toán</h2><div style="display:grid;grid-template-columns:1.2fr 1fr;gap:28px" class="pgd"><div><h4 style="margin-top:0">Thông tin giao hàng</h4>${[['n','Họ và tên','text'],['p','Số điện thoại','tel'],['a','Địa chỉ nhận hàng','text']].map(([k,l,t])=>`<div class="fd"><label>${l}</label><input class="in" data-f="${k}" type="${t}" value="${f[k].replace(/"/g,'&quot;')}"></div>`).join('')}<h4>Phương thức thanh toán</h4>${PAY.map((o,k)=>`<button class="po ${f.y==k?'on':''}" data-a="py" data-k="${k}"><i>${ic(o[0])}</i><div><b>${o[1]}</b><small>${o[2]}</small></div></button>`).join('')}</div><div><h4 style="margin-top:0">Đơn hàng</h4>${Object.entries(S.cart).map(([i,q])=>`<div class="tot" style="padding:6px 0"><span>${P[i-1].n} × ${q}</span><span style="color:var(--fg)">${M(P[i-1].p*q)}</span></div>`).join('')}<div class="tot" style="border-top:1px solid var(--bd);margin-top:8px">Tổng thanh toán<b>${M(total())}</b></div><button class="btn" style="width:100%;height:54px" data-a="confirm">Xác nhận đặt hàng</button></div></div></div>`);
+$('#md').querySelector('.pgd').style.gridTemplateColumns=innerWidth<760?'1fr':'1.2fr 1fr'}
+function login(next){modal(`<div class="mp"><h2>Đăng nhập</h2><p style="color:var(--mu);margin:-8px 0 16px;font-size:14px">Chào mừng bạn trở lại với My SONY</p><div class="fd"><label>Email</label><input class="in" id="em" type="email" value="minhanh@email.com"></div><div class="fd"><label>Mật khẩu</label><input class="in" id="pw" type="password" value="12345678"></div><p class="er" id="er"></p><button class="btn" style="width:100%;height:54px" data-a="dologin" data-next="${next||''}">Đăng nhập</button><p style="text-align:center;font-size:14px;color:var(--mu)">Nhập email và mật khẩu (từ 6 ký tự) bất kỳ để tạo tài khoản.</p></div>`,1)}
+function ok(){const o=last;modal(`<div class="ok"><div class="bg">${ic('check',44)}</div><h2>Đặt hàng thành công!</h2><p>Cảm ơn bạn đã tin chọn Sony. Dự kiến giao hàng sau 2–3 ngày làm việc.</p><div class="code"><small>Mã đơn hàng</small><b>${o.c}</b></div><button class="btn" style="width:100%" data-a="gotrack" data-c="${o.c}">Theo dõi đơn hàng</button><button data-a="close" style="color:var(--mu);font-weight:500;padding:8px">Tiếp tục mua sắm</button></div>`,1)}
+const stp=o=>o.t?Math.min(3,Math.floor((Date.now()-o.t)/15000)):o.s;
+function track(){const c=($('#tc').value||'').trim().toUpperCase(),o=S.orders.find(x=>x.c==c);if(!o){$('#tl').innerHTML='<p class="em" style="display:block">Nhập mã đơn hàng để xem hành trình.</p>';return}const s=stp(o);
+$('#tl').innerHTML=`<b style="font-size:18px">Đơn ${o.c}</b><p style="color:var(--mu);font-size:13px;margin:2px 0 18px">Đặt ngày ${o.d}</p>`+ST.map((x,k)=>`<div class="ts ${k>s?'off':''}"><div class="rl"><div class="dtc ${k>s?'off':''} ${k==s&&s<3?'cur':''}">${ic(x[0],18)}</div>${k<3?`<div class="ln ${k>=s?'off':''}"></div>`:''}</div><div class="tx">${x[1]}<small>${x[2]}</small></div></div>`).join('')}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t)return;const d=t.dataset,i=+d.i;switch(d.a){
+case'open':G=1;detail(i);break;
+case'add':e.stopPropagation();S.cart[i]=(S.cart[i]||0)+1;save();head();toast('Đã thêm vào giỏ hàng');break;
+case'buy':S.cart[i]=(S.cart[i]||0)+1;save();head();pay();break;
+case'ang':G=(G+ +d.n+3)%3;detail(i);break;
+case'chip':F=d.k;grid();if(d.go)$('#sp').scrollIntoView();break;
+case'cart':cart(1);break;
+case'qty':S.cart[i]+=+d.n;if(S.cart[i]<=0)delete S.cart[i];save();cart();break;
+case'pay':pay();break;
+case'py':S.f.y=+d.k;save();pay();break;
+case'login':S.user?(confirm('Đăng xuất khỏi tài khoản '+S.user+'?')&&(S.user=null,save(),head(),toast('Đã đăng xuất'))):login();break;
+case'dologin':{const em=$('#em').value.trim(),pw=$('#pw').value,er=m=>$('#er').textContent=m;if(!/^\S+@\S+\.\S+$/.test(em))return er('Email không hợp lệ');if(pw.length<6)return er('Mật khẩu tối thiểu 6 ký tự');S.user=em;save();head();d.next=='pay'?pay():closeAll();toast('Đăng nhập thành công');break}
+case'confirm':{const f=S.f;if(!count())return;if(!f.n.trim()||!/^[\d\s+]{9,13}$/.test(f.p.trim())||!f.a.trim())return toast('Vui lòng nhập họ tên, số điện thoại hợp lệ và địa chỉ');last={c:'SN-'+(100000+Math.floor(Math.random()*900000)),s:0,t:Date.now(),d:new Date().toLocaleDateString('vi-VN')};S.orders.unshift(last);S.cart={};save();head();ok();break}
+case'gotrack':closeAll();$('#tc').value=d.c;track();$('#tk').scrollIntoView();break;
+case'track':{const o=S.orders.find(x=>x.c==$('#tc').value.trim().toUpperCase());$('#te').textContent=o?'':'Không tìm thấy mã đơn này.';track();break}
+case'inst':toast('Trả góp 0% áp dụng cho đơn từ 3.000.000₫ qua thẻ tín dụng');break;
+case'close':closeAll();break}});
+$('#ov').addEventListener('click',e=>{if(e.target.id=='ov')closeAll()});
+addEventListener('keydown',e=>{if(e.key=='Escape')closeAll()});
+document.addEventListener('input',e=>{const t=e.target;if(t.id=='q'){Q=t.value.trim().toLowerCase();grid();if(Q)$('#sp').scrollIntoView()}if(t.dataset.f){S.f[t.dataset.f]=t.value;save()}});
+$('#so').addEventListener('change',e=>{SO=e.target.value;grid()});
+setInterval(track,5000);init();
+</script></body></html>
